@@ -1,0 +1,4 @@
+*.log
+!vip.log
+NodeJS_Packs.
+text.txt
